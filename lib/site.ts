@@ -8758,6 +8758,338 @@ export const insightArticles: InsightArticle[] = [
       ),
     ],
   },
+  {
+    slug: "brand-consistency-builds-trust",
+    category: "articles",
+    tags: ["Brand Consistency", "Brand Identity", "Branding", "Brand Guidelines", "Dubai Marketing"],
+    contentType: "informational",
+    title: "Brand Consistency: Why Your Brand Must Look Like One Company",
+    titleAr: "الاتساق في الهوية: لماذا يجب أن تبدو علامتك التجارية كشركة واحدة",
+    titleRu: "Единый стиль бренда: почему ваша компания должна выглядеть как одна",
+    seoTitle: "Brand Consistency Guide: Why It Builds Trust and Sales",
+    seoTitleAr: "دليل الاتساق في الهوية: كيف يبني الثقة والمبيعات",
+    seoTitleRu: "Что такое единый стиль бренда и зачем он нужен бизнесу",
+    excerpt:
+      "Before a prospect reads a single line, they have already judged whether your business looks organised. Here's how brand consistency builds trust, and where most brands quietly drift.",
+    excerptAr:
+      "قبل أن يقرأ العميل المحتمل سطراً واحداً، يكون قد حكم على ما إذا كان عملكم يبدو منظماً. إليكم كيف يبني اتساق الهوية الثقة، وأين تنحرف معظم العلامات التجارية بصمت.",
+    excerptRu:
+      "Прежде чем потенциальный клиент прочитает хотя бы строчку, он уже решил, выглядит ли ваш бизнес организованным. Рассказываем, как согласованность строит доверие и где бренды незаметно расходятся.",
+    metaDescription:
+      "What brand consistency is, where brands drift across websites, social media, proposals and ads, what to standardise first, and a one-hour audit to find the gaps.",
+    metaDescriptionAr:
+      "ما هو الاتساق في الهوية، وأين تنحرف العلامات التجارية عبر المواقع ووسائل التواصل والعروض والإعلانات، وما الذي يجب توحيده أولاً، ومراجعة تستغرق ساعة لكشف الفجوات.",
+    metaDescriptionRu:
+      "Что такое единый стиль бренда, где бренды расходятся на сайте, в соцсетях, предложениях и рекламе, с чего начать и как за час найти расхождения.",
+    date: "15 Nov 2026",
+    readingTime: "7 min read",
+    readingTimeAr: "7 دقائق قراءة",
+    readingTimeRu: "7 мин чтения",
+    image: "/images/insights/insights-banner-editorial-walk.jpg",
+    imageAlt:
+      "A black-and-white photograph of a woman in a wide-brimmed hat and a two-tone gown, walking past a stone balustrade",
+    imageAltAr:
+      "صورة بالأبيض والأسود لامرأة ترتدي قبعة عريضة الحافة وفستاناً بلونين، تسير بجوار درابزين حجري",
+    imageAltRu:
+      "Чёрно-белая фотография женщины в широкополой шляпе и двухцветном платье, идущей вдоль каменной балюстрады",
+    imageTopic: "Brand Consistency",
+    imageTopicAr: "الاتساق في الهوية",
+    imageTopicRu: "Единый стиль бренда",
+    faqs: [
+      {
+        q: "What is brand consistency?",
+        a: "Brand consistency is presenting the same logo, colours, typography, photography, tone of voice and behaviour everywhere a customer meets your business, from the website and social media to proposals, emails and ads.",
+      },
+      {
+        q: "Why does brand consistency matter for small businesses?",
+        a: "Smaller businesses have fewer signals of scale to lean on, so each touchpoint carries more weight. Consistent visuals and a consistent voice make a small team look established and reliable, which helps when prospects are comparing you with larger competitors.",
+      },
+      {
+        q: "How often should a brand be audited?",
+        a: "Once a year is a sensible minimum, and any time you launch a new channel, hire a designer or agency, or change a logo or offer. A quick check each quarter catches drift before it spreads into templates and campaigns.",
+      },
+      {
+        q: "Do I need a full brand book to be consistent?",
+        a: "No. A short guide covering logo use, colours, typefaces, photography style, tone of voice and multilingual rules is enough to start. Expand it as the team, channels or markets grow, and use templates so the rules are applied automatically.",
+      },
+    ],
+    faqsAr: [
+      {
+        q: "ما هو الاتساق في الهوية؟",
+        a: "هو الحفاظ على الشعار والألوان والخطوط والتصوير ونبرة الصوت والسلوك نفسها في كل مكان يلتقي فيه العميل بعملكم، من الموقع ووسائل التواصل إلى العروض والبريد الإلكتروني والإعلانات.",
+      },
+      {
+        q: "لماذا يهم الاتساق للأعمال الصغيرة؟",
+        a: "الشركات الصغيرة تملك إشارات حجم أقل تستند إليها، لذلك يحمل كل تواصل وزناً أكبر. المرئيات المتسقة والصوت المتسق يجعلان فريقاً صغيراً يبدو راسخاً وموثوقاً، وهذا مهم حين يقارن العميل المحتمل بينكم وبين منافسين أكبر.",
+      },
+      {
+        q: "كم مرة يجب مراجعة هوية العلامة؟",
+        a: "مرة في السنة على الأقل، وكذلك عند إطلاق قناة جديدة، أو توظيف مصمم أو وكالة، أو تغيير الشعار أو العرض. فحص سريع كل ربع سنة يلتقط الانحراف قبل أن ينتشر إلى القوالب والحملات.",
+      },
+      {
+        q: "هل أحتاج إلى دليل هوية كامل لأكون متسقاً؟",
+        a: "لا. دليل قصير يغطي استخدام الشعار والألوان والخطوط وأسلوب التصوير ونبرة الصوت وقواعد تعدد اللغات يكفي للبداية. وسّعه حين يكبر الفريق أو تتعدد القنوات أو الأسواق، واستخدم القوالب كي تُطبَّق القواعد تلقائياً.",
+      },
+    ],
+    faqsRu: [
+      {
+        q: "Что такое единый стиль бренда?",
+        a: "Это единообразие логотипа, цветов, шрифтов, фотографий, тона общения и поведения в каждом месте, где клиент встречается с вашим бизнесом: от сайта и соцсетей до коммерческих предложений, писем и рекламы.",
+      },
+      {
+        q: "Зачем согласованность малому бизнесу?",
+        a: "У небольших компаний меньше признаков масштаба, на которые можно опереться, поэтому каждое касание весит больше. Согласованные визуалы и голос делают небольшую команду солидной и надёжной, что важно, когда потенциальный клиент сравнивает вас с крупными конкурентами.",
+      },
+      {
+        q: "Как часто нужно проверять стиль бренда?",
+        a: "Минимум раз в год, а также при запуске нового канала, найме дизайнера или агентства, смене логотипа или предложения. Быстрая проверка раз в квартал ловит расхождения до того, как они попадут в шаблоны и кампании.",
+      },
+      {
+        q: "Нужен ли полный брендбук, чтобы быть последовательным?",
+        a: "Нет. Для старта достаточно короткого гайда: использование логотипа, цвета, шрифты, стиль фото, тон общения и правила для нескольких языков. Расширяйте его, когда вырастут команда, каналы или рынки, и используйте шаблоны, чтобы правила применялись автоматически.",
+      },
+    ],
+    body: [
+      h2("Quick Answer"),
+      p(
+        "**Brand consistency means your business looks, sounds and behaves the same way in every place a stranger meets it.** The logo, colours, typefaces, photography, tone of voice and even the layout of a quote all send a signal. When those signals match, people trust you faster. When they don't, a prospect feels uncertain before they have read a single line.",
+      ),
+
+      h2("Why Consistency Matters More Than Ever"),
+      p(
+        "A buyer rarely meets a business once. They see an Instagram post, search the name on Google, open the website on their phone, get a WhatsApp reply, then receive a proposal by email. Each touchpoint is a small judgment. Most people never say what they noticed, but they notice when the typeface changes, the logo is stretched, or the tone shifts from polished to casual between two pages.",
+      ),
+      p(
+        "This matters most where decisions are expensive and trust is slow to build: agency retainers, property, healthcare, professional services. A visitor who cannot tell whether the business they found on social is the same one on the website has no reason to assume the rest of the operation is joined up either.",
+      ),
+
+      h2("The Touchpoints Where Brands Drift"),
+      p(
+        "Most inconsistency is not a decision. It is drift: a new hire builds a deck in a different template, a campaign uses a stock photo, a promotion gets its own colour. Over a year the brand fragments without anyone choosing it. These are the places it usually happens.",
+      ),
+      table(
+        ["Touchpoint", "What usually drifts", "What a consistent version looks like"],
+        [
+          ["Website", "Old headers, mismatched buttons, colours set page by page", "One set of components, one heading scale, one button style"],
+          ["Social media", "Different filters, fonts on graphics, caption tone", "A small set of templates and a caption voice guide"],
+          ["Proposals and invoices", "Different layouts, outdated logos, default fonts", "One proposal template and one invoice layout, locked"],
+          ["Email and WhatsApp", "Signatures with three different logos and titles", "A standard signature and approved quick replies"],
+          ["Paid ads", "Landing pages that look like a different company", "Ad creative built from the same palette and photography"],
+          ["Sales and presentations", "Each rep's own deck and claims", "A master deck with approved case study slides"],
+        ],
+      ),
+
+      h2("What to Standardise First"),
+      p(
+        "You don't need a 200-page brand book on day one. Start with the decisions that touch the most people, most often:",
+      ),
+      ul([
+        "**Logo use:** the approved versions, clear space, minimum size and which background each one goes on.",
+        "**Colour:** a primary palette of a few colours with named values, and a rule for when each one is used.",
+        "**Typography:** one heading face, one body face, and the sizes for each level. In a multilingual business, include the Arabic and Cyrillic pairings too.",
+        "**Photography style:** the light, framing and subject matter, so stock and client images feel related.",
+        "**Tone of voice:** how formal you are, how you address the reader, and the words you avoid.",
+        "**Multilingual rules:** whether the English, Arabic and Russian pages mirror each other in structure, and how the layout changes without losing the hierarchy.",
+      ]),
+
+      h2("Consistency Is Not Sameness"),
+      p(
+        "Being consistent doesn't mean every post looks identical. A brand can vary its formats (a short reel, a long article and a printed card) while sharing one palette, one set of typefaces and one voice. Consistency is what lets the variety read as one company. The aim is recognition, not monotony.",
+      ),
+
+      h2("Consistency and Conversion"),
+      p(
+        "Consistency affects performance in ways that show up in the numbers. A landing page that matches the ad that sent someone there feels like the natural next step. One that looks like a different business creates doubt at the exact moment you want a form filled in. Paid campaigns, the website and the sales follow-up all depend on the same thing: the visitor should feel they are still in the same place. For how one slow or confusing page can drain a whole campaign, read [the real cost of a slow website](/insights/real-cost-of-a-slow-website).",
+      ),
+
+      h2("A One-Hour Brand Consistency Audit"),
+      p("You can find most drift yourself with an hour and a folder of screenshots:"),
+      ol([
+        "Screenshot your homepage, one service page and one article. Put them side by side.",
+        "Do the same with your last five social posts, your current proposal, your email signature and your most recent ad.",
+        "Circle every logo, colour, font and photo style that doesn't match the others.",
+        "Count the variants. If the logo appears in more than three versions, pick one master and retire the rest.",
+        "Check the words: does every piece sound as if the same person wrote it?",
+        "Write down the five fixes that would remove the most doubt, and give each one an owner.",
+      ]),
+      p(
+        "If the list is long, that's normal. It usually means the brand was built piece by piece rather than as a system. A structured review like this is a natural starting point for [our branding services](/services/branding), and the same fixes then carry into the funnel review described in [how to audit your marketing funnel in an afternoon](/insights/audit-your-marketing-funnel-in-an-afternoon).",
+      ),
+
+      h2("Common Mistakes"),
+      ul([
+        "**Treating the logo as the brand.** The logo is one signal. Behaviour, response speed and the quality of conversations carry at least as much weight.",
+        "**Rebranding to fix consistency.** Most inconsistency is solved by a system, not a new identity. A full rebrand resets the recognition you have built and costs more than a clean-up.",
+        "**Letting every channel own its look.** A channel can adapt the brand, but it shouldn't invent a new one.",
+        "**Writing guidelines nobody can find.** A two-page guide your team actually uses beats a perfect PDF in a shared folder nobody opens.",
+      ]),
+
+      h2("The Takeaway"),
+      p(
+        "Brand consistency isn't decoration. It's how a business shows, before any conversation starts, that it is organised, stable and worth the risk. Start with the touchpoints prospects see first, agree on a small set of rules, and enforce them through templates rather than memory. The result is a brand people recognise and trust, in English, Arabic and Russian alike.",
+      ),
+    ],
+    bodyAr: [
+      h2("الإجابة المختصرة"),
+      p(
+        "**الاتساق في الهوية يعني أن يبدو عملكم ويتحدث ويتصرف بالطريقة نفسها في كل مكان يلتقي فيه به الغريب.** الشعار والألوان والخطوط والصور وأسلوب الكتابة، وحتى تنسيق عرض السعر، كلها تُرسل إشارة. حين تتطابق هذه الإشارات يثق الناس بكم أسرع، وحين لا تتطابق يشعر العميل المحتمل بالحيرة قبل أن يقرأ سطراً واحداً.",
+      ),
+
+      h2("لماذا يهم الاتساق أكثر من أي وقت مضى"),
+      p(
+        "نادراً ما يلتقي المشتري بالعلامة التجارية مرة واحدة. يرى منشوراً على إنستغرام، ويبحث عن الاسم على جوجل، ويفتح الموقع من هاتفه، ثم يتلقى رداً عبر واتساب، ثم يستلم عرضاً بالبريد الإلكتروني. كل نقطة تواصل هي حكم صغير. قلّما يقول الناس ما لاحظوه، لكنهم يلاحظون حين يتغير الخط، أو يُمدّ الشعار، أو ينتقل الأسلوب من الرسمي إلى العفوي بين صفحتين.",
+      ),
+      p(
+        "يكون هذا أهم ما يكون حيث تكون القرارات مكلفة والثقة بطيئة في بنائها: عقود الوكالات، والعقارات، والرعاية الصحية، والخدمات المهنية. الزائر الذي لا يستطيع التأكد من أن الشركة التي وجدها على وسائل التواصل هي نفسها الموجودة على الموقع، لا يملك سبباً ليفترض أن بقية العمل متماسك.",
+      ),
+
+      h2("نقاط التواصل التي تنحرف فيها العلامات"),
+      p(
+        "معظم التفاوت ليس قراراً متعمداً، بل انحراف تدريجي: موظف جديد يصمم عرضاً بقالب مختلف، أو حملة تستخدم صورة من المخزون، أو عرض ترويجي يحصل على لون خاص به. وبعد عام تتفتت العلامة دون أن يختار أحد ذلك. وفيما يلي أكثر الأماكن شيوعاً لذلك.",
+      ),
+      table(
+        ["نقطة التواصل", "ما الذي ينحرف عادةً", "كيف تبدو النسخة المتسقة"],
+        [
+          ["الموقع الإلكتروني", "عناوين قديمة، وأزرار غير متطابقة، وألوان متفرقة بين الصفحات", "مجموعة واحدة من المكونات، وسلم عناوين واحد، وأسلوب زر واحد"],
+          ["وسائل التواصل الاجتماعي", "فلاتر مختلفة، وخطوط على التصاميم، ونبرة التعليقات", "عدد قليل من القوالب ودليل صوتي للتعليقات"],
+          ["العروض والفواتير", "تخطيطات متباينة، وشعارات قديمة، وخطوط افتراضية", "قالب واحد للعروض وتخطيط واحد للفواتير، مقفلان"],
+          ["البريد الإلكتروني والواتساب", "توقيعات بثلاثة شعارات وألقاب مختلفة", "توقيع موحد وردود سريعة معتمدة"],
+          ["الإعلانات المدفوعة", "صفحات هبوط تبدو كأنها لشركة أخرى", "تصاميم إعلانية مبنية على اللوحة اللونية والصور نفسها"],
+          ["المبيعات والعروض التقديمية", "عرض خاص بكل مندوب وادعاءات مختلفة", "عرض رئيسي واحد بشرائح دراسات حالة معتمدة"],
+        ],
+      ),
+
+      h2("ما الذي يجب توحيده أولاً"),
+      p(
+        "لا تحتاج إلى دليل هوية من 200 صفحة من اليوم الأول. ابدأ بالقرارات التي تمس أكبر عدد من الناس وتتكرر كثيراً:",
+      ),
+      ul([
+        "**استخدام الشعار:** النسخ المعتمدة، والمساحة الفارغة حوله، والحد الأدنى للحجم، وأي خلفية تُستخدم عليها كل نسخة.",
+        "**الألوان:** لوحة أساسية من بضعة ألوان محددة القيم، مع قاعدة واضحة لاستخدام كل لون.",
+        "**الخطوط:** خط واحد للعناوين وآخر للنص، ومقاسات محددة لكل مستوى. في الأعمال متعددة اللغات، أضف أزواج الخطوط العربية والسيريلية أيضاً.",
+        "**أسلوب التصوير:** الإضاءة والكادرات والموضوعات، حتى تبدو صور المخزون وصور العملاء مترابطة.",
+        "**نبرة الصوت:** مدى رسمية الكلام، وكيف تخاطب القارئ، والكلمات التي تتجنبها.",
+        "**قواعد تعدد اللغات:** هل تتطابق صفحات الإنجليزية والعربية والروسية في البنية، وكيف يتغير التخطيط دون أن تفقد التسلسل الهرمي للمحتوى.",
+      ]),
+
+      h2("الاتساق لا يعني التطابق"),
+      p(
+        "أن تكون متسقاً لا يعني أن تبدو كل منشورة متطابقة. يمكن للعلامة أن تتنوع في الصيغ، كفيديو قصير ومقال طويل وبطاقة مطبوعة، مع مشاركة اللوحة اللونية والخطوط والنبرة نفسها. الاتساق هو ما يجعل هذا التنوع يبدو كأنه صادر عن شركة واحدة. الهدف هو التعرف السريع، لا الرتابة.",
+      ),
+
+      h2("الاتساق والتحويل"),
+      p(
+        "يؤثر الاتساق في الأداء بطرق تظهر في الأرقام. صفحة الهبوط التي تطابق الإعلان الذي أوصل الزائر إليها تبدو كالخطوة التالية الطبيعية. أما الصفحة التي تبدو كأنها لشركة مختلفة فتخلق شكاً في اللحظة التي تريد فيها ملء النموذج. الحملات المدفوعة والموقع ومتابعة المبيعات كلها تعتمد على الأمر نفسه: يجب أن يشعر الزائر بأنه ما زال في المكان نفسه. لمعرفة كيف تستنزف صفحة واحدة بطيئة أو مربكة حملةً كاملة، اقرأ [التكلفة الحقيقية لموقع إلكتروني بطيء](/insights/real-cost-of-a-slow-website).",
+      ),
+
+      h2("مراجعة للاتساق في ساعة واحدة"),
+      p("يمكنك اكتشاف معظم الانحرافات بنفسك خلال ساعة ومجلد من لقطات الشاشة:"),
+      ol([
+        "التقط لقطة للصفحة الرئيسية لموقعك، وصفحة خدمة واحدة، ومقالة واحدة، وضعها جنباً إلى جنب.",
+        "افعل الشيء نفسه مع آخر خمسة منشورات على وسائل التواصل، وأحدث عرض لديك، وتوقيع بريدك الإلكتروني، وآخر إعلان.",
+        "ضع دائرة حول كل شعار أو لون أو خط أو أسلوب تصوير لا يتطابق مع البقية.",
+        "عُدّ النسخ المختلفة. إذا ظهر الشعار في أكثر من ثلاث نسخ، فاختر نسخة رئيسية واحدة وأوقف البقية.",
+        "تحقق من الكلمات: هل يبدو كل محتوى كأن الشخص نفسه كتبه؟",
+        "اكتب الإصلاحات الخمسة التي ستزيل أكبر قدر من الشك، وعيّن مسؤولاً عن كل منها.",
+      ]),
+      p(
+        "إذا كانت القائمة طويلة فهذا طبيعي عادةً، ويعني أن العلامة بُنيت قطعةً قطعةً لا كنظام متكامل. ويُعد مثل هذا الفحص المنظم نقطة بداية طبيعية لـ[خدمات الهوية البصرية لدينا](/services/branding)، ثم تنتقل الإصلاحات نفسها إلى مراجعة القمع التسويقي الموضحة في [كيف تراجع قمع التسويق لديك في بعد ظهر واحد](/insights/audit-your-marketing-funnel-in-an-afternoon).",
+      ),
+
+      h2("أخطاء شائعة"),
+      ul([
+        "**اعتبار الشعار هو العلامة كلها.** الشعار إشارة واحدة. السلوك وسرعة الرد وجودة التواصل لها وزن مماثل أو أكبر.",
+        "**إعادة بناء الهوية لإصلاح الاتساق.** معظم التفاوت يُحل بنظام لا بهوية جديدة. إعادة البناء الكاملة تُصفّر ما بنيته من معرفة بالعلامة، وتكلف أكثر من التنظيف.",
+        "**ترك كل قناة تحدد شكلها.** يمكن للقناة أن تكيّف العلامة، لكن لا ينبغي أن تخترع علامة جديدة.",
+        "**كتابة إرشادات لا يجدها أحد.** دليل من صفحتين يستخدمه الفريق فعلاً أفضل من ملف PDF مثالي في مجلد مشترك لا يفتحه أحد.",
+      ]),
+
+      h2("الخلاصة"),
+      p(
+        "الاتساق في الهوية ليس زينة. إنه الطريقة التي تُثبت بها الشركة، قبل بدء أي محادثة، أنها منظمة ومستقرة وتستحق المخاطرة. ابدأ بنقاط التواصل التي يراها العملاء المحتملون أولاً، واتفق على مجموعة صغيرة من القواعد، وطبّقها عبر القوالب لا عبر الذاكرة. والنتيجة علامة يعرفها الناس ويثقون بها، بالإنجليزية والعربية والروسية على حد سواء.",
+      ),
+    ],
+    bodyRu: [
+      h2("Краткий ответ"),
+      p(
+        "**Единый стиль бренда означает, что ваш бизнес выглядит, звучит и ведёт себя одинаково в каждом месте, где с ним встречается незнакомый человек.** Логотип, цвета, шрифты, фотографии, тон общения и даже оформление коммерческого предложения посылают сигнал. Когда сигналы совпадают, люди доверяют быстрее. Когда нет, потенциальный клиент чувствует неуверенность ещё до того, как прочитает хотя бы строчку.",
+      ),
+
+      h2("Почему согласованность важнее, чем кажется"),
+      p(
+        "Покупатель редко сталкивается с бизнесом один раз. Он видит публикацию в Instagram, ищет название в Google, открывает сайт с телефона, получает ответ в WhatsApp, а затем коммерческое предложение по email. Каждая точка контакта — маленькое суждение. Большинство людей не говорят, что заметили, но замечают, когда меняется шрифт, логотип растянут или тон резко переходит от официального к небрежному между двумя страницами.",
+      ),
+      p(
+        "Это особенно важно там, где решения дороги, а доверие строится медленно: агентские контракты, недвижимость, здравоохранение, профессиональные услуги. Посетитель, который не может понять, тот ли это бизнес в соцсетях, что и на сайте, не имеет оснований считать, что остальное тоже связано воедино.",
+      ),
+
+      h2("Где бренды расходятся"),
+      p(
+        "Большая часть несогласованности — не решение, а постепенный дрейф: новый сотрудник делает презентацию в другом шаблоне, кампания использует стоковое фото, акция получает собственный цвет. Через год бренд рассыпается, и никто этого не выбирал. Ниже — самые частые места, где это происходит.",
+      ),
+      table(
+        ["Точка контакта", "Что обычно расходится", "Как выглядит согласованная версия"],
+        [
+          ["Сайт", "Старые заголовки, разные кнопки, цвета, заданные по страницам", "Один набор компонентов, одна шкала заголовков, один стиль кнопок"],
+          ["Соцсети", "Разные фильтры, шрифты в графике, тон подписей", "Небольшой набор шаблонов и гайд по голосу бренда для подписей"],
+          ["Коммерческие предложения и счета", "Разная вёрстка, устаревшие логотипы, шрифты по умолчанию", "Один шаблон предложения и один макет счёта, зафиксированные"],
+          ["Email и WhatsApp", "Подписи с тремя разными логотипами и должностями", "Единая подпись и утверждённые быстрые ответы"],
+          ["Платная реклама", "Посадочные страницы, похожие на другую компанию", "Креативы, построенные на той же палитре и фотографиях"],
+          ["Продажи и презентации", "У каждого менеджера своя презентация и свои заявления", "Общая презентация с утверждёнными слайдами кейсов"],
+        ],
+      ),
+
+      h2("С чего начать стандартизацию"),
+      p(
+        "Полноценный брендбук из 200 страниц не нужен в первый день. Начните с решений, которые касаются больше всего людей и встречаются чаще всего:",
+      ),
+      ul([
+        "**Использование логотипа:** утверждённые версии, охранное поле, минимальный размер и фон для каждой версии.",
+        "**Цвет:** основная палитра из нескольких цветов с заданными значениями и правилом, когда какой использовать.",
+        "**Типографика:** один шрифт для заголовков, один для текста и размеры для каждого уровня. В многоязычном бизнесе добавьте пары для арабского и кириллицы.",
+        "**Стиль фотографии:** свет, композиция и тематика, чтобы стоковые и клиентские снимки выглядели родственными.",
+        "**Тон общения:** насколько вы формальны, как обращаетесь к читателю и каких слов избегаете.",
+        "**Правила для нескольких языков:** совпадают ли страницы на английском, арабском и русском по структуре и как меняется вёрстка, не теряя иерархии.",
+      ]),
+
+      h2("Согласованность — не одинаковость"),
+      p(
+        "Быть последовательным не значит, что каждая публикация выглядит одинаково. Бренд может менять форматы: короткий ролик, длинная статья и печатная визитка способны использовать одну палитру, шрифты и голос. Именно это делает разнообразие похожим на одну компанию. Цель — узнаваемость, а не монотонность.",
+      ),
+
+      h2("Согласованность и конверсия"),
+      p(
+        "Единство влияет на результаты, и это видно в цифрах. Посадочная страница, которая совпадает с объявлением, что привело посетителя, воспринимается как естественный следующий шаг. Страница, похожая на другую компанию, порождает сомнение именно в тот момент, когда нужно заполнить форму. Платная реклама, сайт и последующие продажи зависят от одного: посетитель должен чувствовать, что он всё ещё в том же месте. О том, как одна медленная или запутанная страница съедает кампанию, читайте в статье [Реальная стоимость медленного сайта](/insights/real-cost-of-a-slow-website).",
+      ),
+
+      h2("Аудит согласованности за час"),
+      p("Большую часть расхождений можно найти самостоятельно, потратив час и папку со скриншотами:"),
+      ol([
+        "Сделайте скриншоты главной страницы сайта, одной страницы услуги и одной статьи. Расположите их рядом.",
+        "Сделайте то же самое с последними пятью публикациями в соцсетях, актуальным коммерческим предложением, подписью в email и самым свежим объявлением.",
+        "Обведите каждый логотип, цвет, шрифт и стиль фото, который не совпадает с остальными.",
+        "Посчитайте варианты. Если логотип встречается в более чем трёх версиях, выберите одну главную и уберите остальные.",
+        "Проверьте слова: звучит ли каждый материал так, будто его написал один и тот же человек?",
+        "Запишите пять исправлений, которые снимут больше всего сомнений, и назначьте ответственного за каждое.",
+      ]),
+      p(
+        "Если список длинный, это обычное дело. Обычно это значит, что бренд собирали по частям, а не как систему. Такой структурированный обзор — естественная отправная точка для [наших услуг по брендингу](/services/branding), а исправления затем переходят в аудит воронки, описанный в статье [Как проверить маркетинговую воронку за один день](/insights/audit-your-marketing-funnel-in-an-afternoon).",
+      ),
+
+      h2("Частые ошибки"),
+      ul([
+        "**Считать логотип брендом целиком.** Логотип — лишь один сигнал. Поведение, скорость ответа и качество общения весят не меньше.",
+        "**Ребрендинг как способ навести порядок.** Большую часть несогласованности устраняет система, а не новая айдентика. Полный ребрендинг обнуляет накопленное узнавание и обходится дороже, чем уборка.",
+        "**Позволять каждому каналу задавать собственный облик.** Канал может адаптировать бренд, но не должен придумывать новый.",
+        "**Писать рекомендации, которые никто не может найти.** Двухстраничный гайд, которым пользуется команда, полезнее идеального PDF в общей папке, которую никто не открывает.",
+      ]),
+
+      h2("Итог"),
+      p(
+        "Единый стиль бренда — не украшение. Это способ показать, ещё до начала разговора, что компания организована, стабильна и стоит риска. Начните с точек контакта, которые потенциальные клиенты видят первыми, договоритесь о небольшом наборе правил и закрепите их в шаблонах, а не в памяти. Результат — бренд, который люди узнают и которому доверяют, на английском, арабском и русском языках.",
+      ),
+    ],
+  },
 ];
 
 export function getInsightArticle(slug: string): InsightArticle | undefined {
