@@ -43,6 +43,10 @@ function LogoCard({ logo, hidden }: { logo: Logo; hidden?: boolean }) {
         width={logo.width}
         height={logo.height}
         sizes="160px"
+        // Already pre-sized WebP (see scripts/prepare-client-logos.mjs), so skip
+        // the on-demand optimizer: on Vercel it returns 402 once the image
+        // quota is spent, which left some logos as broken-image icons.
+        unoptimized
         className="h-auto max-w-full"
         style={{ width: `calc(${displayWidth(logo.width, logo.height)}px * var(--logo-scale))` }}
       />
