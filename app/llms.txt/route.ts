@@ -1,4 +1,4 @@
-import { insightCategories, nav, services, site } from "@/lib/site";
+import { insightArticles, insightCategories, nav, services, site } from "@/lib/site";
 
 /**
  * `/llms.txt` — the emerging convention (llmstxt.org) for a plain-text
@@ -36,6 +36,12 @@ export function GET() {
   );
   for (const category of insightCategories) {
     lines.push(`- [${category.name}](${site.domain}/insights?category=${category.slug}): ${category.description}`);
+  }
+  lines.push("");
+
+  lines.push("## Articles");
+  for (const article of insightArticles) {
+    lines.push(`- [${article.title}](${site.domain}/insights/${article.slug}): ${article.excerpt}`);
   }
   lines.push("");
 
