@@ -15,7 +15,12 @@ const nextConfig: NextConfig = {
    * negotiation. No source assets change.
    */
   images: {
-    formats: ["image/avif", "image/webp"],
+    // Serve image files as-is. Vercel's on-demand optimizer returns 402 once
+    // the image quota is spent, which left uncached insight covers, the
+    // archive grid and client logos as broken-image icons. The source files
+    // are already web-sized, so skipping the optimizer trades some bytes for
+    // images that always load. Remove this flag once the quota is healthy.
+    unoptimized: true,
   },
   /**
    * The project sits inside a parent folder that also holds a stray
